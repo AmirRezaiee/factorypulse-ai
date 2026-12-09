@@ -8,3 +8,7 @@ venv/
 *.abf
 **/.pbi/
 **/localSettings.json
+
+__pycache__/
+*.pyc
+pipeline/output/
