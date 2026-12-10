@@ -1,0 +1,60 @@
+table quality_by_line
+	lineageTag: 9a87ee65-b6ee-4694-98fe-93e08872322e
+
+	column line_id
+		dataType: string
+		lineageTag: 0d8cd25a-1f08-4254-8f64-9293021876a8
+		summarizeBy: none
+		sourceColumn: line_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_modules
+		dataType: int64
+		formatString: 0
+		lineageTag: 0382f8eb-9650-45c6-a3bd-a407e30a644e
+		summarizeBy: sum
+		sourceColumn: total_modules
+
+		annotation SummarizationSetBy = Automatic
+
+	column intervention_modules
+		dataType: int64
+		formatString: 0
+		lineageTag: 86123140-0064-44a2-b62e-cc729f50f3d5
+		summarizeBy: sum
+		sourceColumn: intervention_modules
+
+		annotation SummarizationSetBy = Automatic
+
+	column no_intervention_modules
+		dataType: int64
+		formatString: 0
+		lineageTag: 528d3d2f-6465-459e-b459-c5782e01c213
+		summarizeBy: sum
+		sourceColumn: no_intervention_modules
+
+		annotation SummarizationSetBy = Automatic
+
+	column yield_proxy_pct
+		dataType: double
+		lineageTag: bf609cad-726a-4d9b-a0ff-9fa7b321938a
+		summarizeBy: sum
+		sourceColumn: yield_proxy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition quality_by_line = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("P:\pipeline\output\kpi\quality_by_line.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"line_id", type text}, {"total_modules", Int64.Type}, {"intervention_modules", Int64.Type}, {"no_intervention_modules", Int64.Type}, {"yield_proxy_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,42 @@
+table downtime_rate_by_line
+	lineageTag: 247a1d5c-31b7-4f8a-80d6-35053ff93cf9
+
+	column line_id
+		dataType: string
+		lineageTag: b20c4131-7ad6-4970-a5a1-c8eef5301be3
+		summarizeBy: none
+		sourceColumn: line_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column unplanned_stop_min
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b8802f7-f7ff-40d7-be4a-04a81983d1d1
+		summarizeBy: sum
+		sourceColumn: unplanned_stop_min
+
+		annotation SummarizationSetBy = Automatic
+
+	column unplanned_downtime_pct
+		dataType: double
+		lineageTag: f85719bf-23a5-41cb-890e-db2008f8b100
+		summarizeBy: sum
+		sourceColumn: unplanned_downtime_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition downtime_rate_by_line = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("P:\pipeline\output\kpi\downtime_rate_by_line.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"line_id", type text}, {"unplanned_stop_min", Int64.Type}, {"unplanned_downtime_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
