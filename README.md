@@ -127,3 +127,53 @@ The dashboard pages were reviewed visually in an earlier local test. Automated r
 FactoryPulse AI demonstrates an end-to-end analytical workflow connecting manufacturing domain knowledge with Python, machine learning, and Power BI.
 
 It is a technical portfolio project, not a commercial application or operational forecasting system.
+
+## FactoryPulse AI 2.0 - Downtime & Yield Intelligence
+
+FactoryPulse AI 2.0 extends the original portfolio project with a reproducible SQLite analytics pipeline, SQL-based manufacturing KPIs, and an enhanced three-page Power BI dashboard.
+
+### What's New
+
+- Python pipeline for loading and validating synthetic manufacturing datasets into SQLite.
+- SQL analysis of unplanned downtime rates and quality intervention trends by production line.
+- Automated CSV exports for Power BI using `python -m pipeline.export_kpis`.
+- Automated data-quality tests using pytest.
+- Enhanced Power BI dashboard with three pages: Executive Overview, Quality Deep Dive, and Downtime & Yield Intelligence.
+
+### Reproduce the Analytics Pipeline
+
+From the repository root, run:
+
+```powershell
+python -m pipeline.run --source powerbi/data/gold
+python -m pipeline.export_kpis
+python -m pytest tests -v
+```
+
+The pipeline generates a local SQLite database and KPI CSV files under `pipeline/output/`.
+
+### Open the Enhanced Power BI Dashboard
+
+The enhanced project is located at:
+
+`powerbi/FactoryPulse_AI_2_Dashboard/FactoryPulse_Executive_Project.pbip`
+
+The current Power BI model references CSV files through a Windows drive mapping named `P:`.
+
+From the repository root in PowerShell, run:
+
+```powershell
+subst P: (Get-Location).Path
+```
+
+Run the analytics pipeline and KPI exporter before opening the enhanced Power BI project. Then open the `.pbip` file in Power BI Desktop and refresh the model.
+
+If drive `P:` already exists, verify that it points to the correct repository directory before opening the report.
+
+### KPI Definitions and Limitations
+
+- **Unplanned Downtime Rate:** Unplanned stop minutes divided by available minutes plus total stop minutes. This is not OEE Availability.
+- **Intervention-Free Rate:** Percentage of records without a recorded quality intervention. This is a quality proxy, not actual First Pass Yield (FPY).
+- All data is synthetic and intended for portfolio demonstration.
+- The enhanced Power BI project currently depends on a Windows-specific drive mapping and is not fully portable without configuration.
+
