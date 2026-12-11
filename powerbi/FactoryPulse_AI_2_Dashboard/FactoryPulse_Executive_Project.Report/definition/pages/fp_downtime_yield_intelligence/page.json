@@ -26,7 +26,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'fp_studio_overview.jpg'"
+                    "Value": "'fp_studio_downtime_v2.jpg'"
                   }
                 }
               },
@@ -35,7 +35,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "fp_studio_overview.jpg"
+                    "ItemName": "fp_studio_downtime_v2.jpg"
                   }
                 }
               },
