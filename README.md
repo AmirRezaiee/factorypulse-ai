@@ -167,24 +167,15 @@ The enhanced project is located at:
 
 `powerbi/FactoryPulse_AI_2_Dashboard/FactoryPulse_Executive_Project.pbip`
 
-The current Power BI model references CSV files through a Windows drive mapping named `P:`.
-
-From the repository root in PowerShell, run:
-
-```powershell
-subst P: (Get-Location).Path
-```
-
-Run the analytics pipeline and KPI exporter before opening the enhanced Power BI project. Then open the `.pbip` file in Power BI Desktop and refresh the model.
-
-If drive `P:` already exists, verify that it points to the correct repository directory before opening the report.
+The Power BI project uses local CSV data sources. After cloning the repository, update the data-source paths in Power BI Desktop to match your local repository location, run the analytics pipeline and KPI exporter, and refresh the model.
 
 ### KPI Definitions and Limitations
 
 - **Unplanned Downtime Rate:** Unplanned stop minutes divided by available minutes plus total stop minutes. This is not OEE Availability.
 - **Intervention-Free Rate:** Percentage of records without a recorded quality intervention. This is a quality proxy, not actual First Pass Yield (FPY).
 - All data is synthetic and intended for portfolio demonstration.
-- The enhanced Power BI project currently depends on a Windows-specific drive mapping and is not fully portable without configuration.
+- Power BI data-source paths may require configuration when opening the project on another computer.
+
 
 
 
