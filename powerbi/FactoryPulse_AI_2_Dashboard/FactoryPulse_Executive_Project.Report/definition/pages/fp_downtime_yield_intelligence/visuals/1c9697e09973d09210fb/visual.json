@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1c9697e09973d09210fb",
   "position": {
-    "x": 235.35027624309393,
+    "x": 247.41952117863721,
     "y": 45.259668508287291,
     "z": 11000,
-    "height": 99.571270718232043,
+    "height": 49.785635359116021,
     "width": 890.10681399631676,
     "tabOrder": 11000
   },
@@ -19,16 +19,58 @@
               {
                 "textRuns": [
                   {
-                    "value": "FactoryPulse AI | DOWNTIME & YIELD INTELLIGENCE",
-                    "textStyle": {
-                      "fontWeight": "bold",
-                      "fontSize": "24pt",
-                      "color": "#174a8b"
-                    }
+                    "value": ""
                   }
                 ]
               }
             ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'FactoryPulse AI 2.0 | DOWNTIME & YIELD INTELLIGENCE '"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "27D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#073B92'"
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       ]

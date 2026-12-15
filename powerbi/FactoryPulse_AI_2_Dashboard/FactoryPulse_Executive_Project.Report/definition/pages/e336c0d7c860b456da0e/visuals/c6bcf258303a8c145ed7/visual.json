@@ -42,7 +42,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'FactoryPulse AI  |  SOLAR MANUFACTURING'"
+                  "Value": "'FactoryPulse AI 2.0 |  SOLAR MANUFACTURING'"
                 }
               }
             },
@@ -60,11 +60,18 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "34D"
+                  "Value": "27D"
                 }
               }
             },
             "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "bold": {
               "expr": {
                 "Literal": {
                   "Value": "true"

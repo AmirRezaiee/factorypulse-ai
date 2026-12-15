@@ -26,7 +26,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'fp_studio_overview_v2.jpg'"
+                    "Value": "'01_Executive_Overview.png'"
                   }
                 }
               },
@@ -35,7 +35,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "fp_studio_overview_v2.jpg"
+                    "ItemName": "01_Executive_Overview6330954269712755.png"
                   }
                 }
               },

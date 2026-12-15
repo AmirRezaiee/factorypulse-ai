@@ -19,3 +19,6 @@ powerbi/FactoryPulse_AI_2_Dashboard/*_BACKUP/
 powerbi/FactoryPulse_AI_2_Dashboard/*_BEFORE_FIX/
 # Local Git patch backups
 *.patch
+
+powerbi/FactoryPulse_AI_2_Dashboard_UNIFIED_BACKUP/
+powerbi/*.zip

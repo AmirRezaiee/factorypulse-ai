@@ -5,7 +5,7 @@
     "x": 1315,
     "y": 175,
     "z": 3000,
-    "height": 130,
+    "height": 120,
     "width": 340,
     "tabOrder": 3000
   },
@@ -175,7 +175,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },

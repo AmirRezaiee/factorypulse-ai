@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "fp_subtitle_2026",
   "position": {
-    "x": 245,
-    "y": 118,
+    "x": 244.40220994475138,
+    "y": 108.6232044198895,
     "z": 22000,
     "height": 26,
     "width": 1250,

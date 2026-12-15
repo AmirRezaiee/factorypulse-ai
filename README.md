@@ -1,4 +1,4 @@
-# FactoryPulse AI 2.0 | Manufacturing Downtime & Yield Intelligence Platform
+﻿# FactoryPulse AI 2.0 | Manufacturing Downtime & Yield Intelligence Platform
 
 **Independent Portfolio Project | Python · Machine Learning · Power BI**
 
@@ -40,8 +40,13 @@ Provides a high-level view of simulated manufacturing operations, including prod
 
 Examines quality performance across simulated production lines, including repair and retest comparisons, weekly quality trends, and quality intervention metrics.
 
-**Power BI project file:** `powerbi/FactoryPulse_Executive_Project.pbip`
+**Power BI project file:** `powerbi/FactoryPulse_AI_2_Dashboard/FactoryPulse_Executive_Project.pbip`
 
+### Downtime & Yield Intelligence
+
+Analyzes simulated unplanned downtime, stop frequency, downtime duration, and production-line comparisons.
+
+The unplanned downtime rate is not equivalent to OEE Availability. The intervention-free rate is an analytical proxy, not a validated First Pass Yield (FPY) metric.
 ### Dashboard Preview
 
 #### Executive Overview
@@ -104,7 +109,7 @@ Additional methodology and limitations are documented in `ml/README.md`.
 ## Open the Power BI Project
 
 1. Install Power BI Desktop.
-2. Open `powerbi/FactoryPulse_Executive_Project.pbip`.
+2. Open `powerbi/FactoryPulse_AI_2_Dashboard/FactoryPulse_Executive_Project.pbip`.
 3. If Power Query requests updated file paths, point the CSV data sources to the corresponding files under `powerbi/data/gold/`.
 4. Refresh the data model.
 
@@ -180,4 +185,6 @@ If drive `P:` already exists, verify that it points to the correct repository di
 - **Intervention-Free Rate:** Percentage of records without a recorded quality intervention. This is a quality proxy, not actual First Pass Yield (FPY).
 - All data is synthetic and intended for portfolio demonstration.
 - The enhanced Power BI project currently depends on a Windows-specific drive mapping and is not fully portable without configuration.
+
+
 

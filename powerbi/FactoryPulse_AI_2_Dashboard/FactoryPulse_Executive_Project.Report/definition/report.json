@@ -56,18 +56,18 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "fp_studio_downtime_v2.jpg",
-          "path": "fp_studio_downtime_v2.jpg",
+          "name": "01_Executive_Overview6330954269712755.png",
+          "path": "01_Executive_Overview6330954269712755.png",
           "type": "Image"
         },
         {
-          "name": "fp_studio_overview_v2.jpg",
-          "path": "fp_studio_overview_v2.jpg",
+          "name": "02_Quality_Deep_Dive22838752850736266.png",
+          "path": "02_Quality_Deep_Dive22838752850736266.png",
           "type": "Image"
         },
         {
-          "name": "fp_studio_quality_v2.jpg",
-          "path": "fp_studio_quality_v2.jpg",
+          "name": "03_Downtime_Yield563759499583641.png",
+          "path": "03_Downtime_Yield563759499583641.png",
           "type": "Image"
         }
       ]
