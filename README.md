@@ -1,4 +1,4 @@
-# FactoryPulse AI | Solar Manufacturing Analytics & Machine Learning
+# FactoryPulse AI 2.0 | Manufacturing Downtime & Yield Intelligence Platform
 
 **Independent Portfolio Project | Python · Machine Learning · Power BI**
 
@@ -30,7 +30,7 @@ It combines an interactive Power BI reporting project with a reproducible Python
 
 ## Power BI Dashboard
 
-The Power BI project includes two report pages.
+FactoryPulse AI 2.0 includes an enhanced three-page Power BI dashboard covering executive manufacturing performance, quality analysis, and downtime and yield intelligence. The original two-page dashboard is also preserved for reference.
 
 ### Executive Overview
 
@@ -46,11 +46,15 @@ Examines quality performance across simulated production lines, including repair
 
 #### Executive Overview
 
-![Executive Overview Dashboard](screenshots/executive_overview.png)
+![Executive Overview Dashboard](screenshots/executive_overview_v2.png)
 
 #### Quality Deep Dive
 
-![Quality Deep Dive Dashboard](screenshots/quality_deep_dive.png)
+![Quality Deep Dive Dashboard](screenshots/quality_deep_dive_v2.png)
+
+#### Downtime & Yield Intelligence
+
+![FactoryPulse AI 2.0 - Downtime and Yield Intelligence](screenshots/downtime_yield_intelligence.png)
 
 ## Machine Learning Experiment
 
